@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registration Form - Intelligent System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Registration Form</h1>
+    <div id="alert" class="alert" aria-live="polite" hidden></div>
+
+    <form id="regForm" novalidate>
+
+      <div class="row">
+        <label>First Name *
+          <input id="firstName" name="firstName" required>
+          <small class="error" id="err-firstName"></small>
+        </label>
+
+        <label>Last Name *
+          <input id="lastName" name="lastName" required>
+          <small class="error" id="err-lastName"></small>
+        </label>
+      </div>
+
+      <label>Email *
+        <input id="email" type="email" required>
+        <small class="error" id="err-email"></small>
+      </label>
+
+      <label>Phone Number *
+        <input id="phone" placeholder="e.g. +91XXXXXXXXXX" required>
+        <small class="error" id="err-phone"></small>
+      </label>
+
+      <div class="row">
+        <label>Age
+          <input id="age" type="number" min="0" max="150">
+        </label>
+
+        <fieldset class="gender">
+          <legend>Gender *</legend>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+          <small class="error" id="err-gender"></small>
+        </fieldset>
+      </div>
+
+      <label>Address
+        <textarea id="address" rows="3"></textarea>
+      </label>
+
+      <div class="row">
+        <label>Country *
+          <select id="country" required>
+            <option value="">-- Select Country --</option>
+            <option value="IN">India</option>
+            <option value="US">United States</option>
+            <option value="AU">Australia</option>
+            <option value="GB">United Kingdom</option>
+          </select>
+          <small class="error" id="err-country"></small>
+        </label>
+
+        <label>State *
+          <select id="state" required>
+            <option value="">-- Select State --</option>
+          </select>
+          <small class="error" id="err-state"></small>
+        </label>
+      </div>
+
+      <label>City *
+        <select id="city" required>
+          <option value="">-- Select City --</option>
+        </select>
+        <small class="error" id="err-city"></small>
+      </label>
+
+      <div class="row">
+        <label>Password *
+          <input id="password" type="password" required>
+          <small class="error" id="err-password"></small>
+        </label>
+
+        <label>Confirm Password *
+          <input id="confirmPassword" type="password" required>
+          <small class="error" id="err-confirmPassword"></small>
+        </label>
+      </div>
+
+      <div class="pw-meter" id="pw-meter">Strength: <span id="pw-strength">-</span></div>
+
+      <!-- FIXED CHECKBOX BLOCK -->
+      <div class="terms-row">
+        <input id="terms" type="checkbox" required>
+        <label for="terms">I accept the Terms & Conditions *</label>
+      </div>
+      <small class="error" id="err-terms"></small>
+
+      <!-- FIXED BUTTON BLOCK -->
+      <div class="form-buttons">
+        <button id="submitBtn" type="submit" disabled>Submit</button>
+        <button id="resetBtn" type="button" class="ghost">Reset</button>
+      </div>
+
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

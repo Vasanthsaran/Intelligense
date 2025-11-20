@@ -1,0 +1,150 @@
+:root{
+  --accent:#2b6cb0;
+  --danger:#e53e3e;
+  --muted:#666;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  font-family:system-ui,Segoe UI,Roboto,Arial;
+  background:#f6f8fb;
+  color:#111;
+  margin:0;
+  padding:20px;
+}
+
+.container{
+  max-width:780px;
+  margin:12px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(10,10,10,0.06);
+}
+
+h1{ text-align:center; }
+
+label{
+  display:block;
+  margin-bottom:12px;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:8px;
+  border:1px solid #ccd;
+  border-radius:6px;
+}
+
+.row{
+  display:flex;
+  gap:12px;
+}
+
+.row > label{
+  flex:1;
+}
+
+.gender{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  border:none;
+  padding:0;
+}
+
+.error{
+  color:var(--danger);
+  font-size:12px;
+  height:14px;
+}
+
+.alert{
+  padding:10px;
+  border-radius:6px;
+  margin-bottom:12px;
+}
+
+.alert.success{
+  background:#e6fffa;
+  border:1px solid #b2f5ea;
+  color:#22543d;
+}
+
+.alert.error{
+  background:#fff5f5;
+  border:1px solid #fed7d7;
+  color:#742a2a;
+}
+
+button{
+  background:var(--accent);
+  color:#fff;
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+button.ghost{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid #e6eef9;
+}
+
+button:disabled{
+  opacity:0.6;
+  cursor:not-allowed;
+}
+
+.pw-meter{
+  margin-bottom:12px;
+  font-size:14px;
+}
+
+@media(max-width:700px){
+  .row{ flex-direction:column; }
+}
+
+/* FIXED CHECKBOX */
+.terms-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  width: 100%;
+}
+
+/* FIXED BUTTON ALIGNMENT */
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  justify-content: flex-start;
+}
+/* targets only text-like inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  width:100%;
+  padding:8px;
+  border:1px solid #ccd;
+  border-radius:6px;
+}
+
+/* keep checkboxes & radios default size */
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  border: none;
+  appearance: auto;
+  -webkit-appearance: checkbox;
+  background: transparent;
+}
